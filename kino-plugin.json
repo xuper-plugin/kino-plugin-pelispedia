@@ -1,8 +1,8 @@
 {
   "id": "pelispedia",
   "name": "Pelispedia",
-  "version": "0.4.10",
-  "apiVersion": 30,
+  "version": "0.4.11",
+  "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
   "description": "Películas y series en español latino, castellano o subtituladas de pelispedia.is: sección propia, géneros, búsqueda y varias opciones por título.",
@@ -177,6 +177,9 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "a71a9b9f5dd5b1c2fb260c8ba6dd267c9e67b5a21705e118293dbe9b01691bfe02f962b8bd572c606b9cce9eb32f16d96ec15222f5292e3cfd98ed77b022d503"
-  }
+    "value": "7e13c9fdd4168fad53c09527aefad41bb2f622ec922a30856ad9552063d43644c3ad2357a67b6587b332f598b55f483bc31e297192febd53f2725871490e9d07"
+  },
+  "bundles": [
+    "xuper-plugin/kino-plugin-kino-resolver"
+  ]
 }
