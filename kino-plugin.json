@@ -1,7 +1,7 @@
 {
   "id": "pelispedia",
   "name": "Pelispedia",
-  "version": "0.4.11",
+  "version": "0.5.0",
   "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -177,7 +177,7 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "7e13c9fdd4168fad53c09527aefad41bb2f622ec922a30856ad9552063d43644c3ad2357a67b6587b332f598b55f483bc31e297192febd53f2725871490e9d07"
+    "value": "ad9431e07d00f984fc5228549a8d6a2fe28316f8bbe050ba82e619ea458d83754e131a8091625e8c5ad630bbf2b40ae77ee27a74c0b08e7d4ec2d962a097a70d"
   },
   "bundles": [
     "xuper-plugin/kino-plugin-kino-resolver"
